@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: demo
+  profiles:
+    default: dev
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    database: PostgreSQL
+
+  jackson:
+    mapper:
+      sort-properties-alphabetically: false
+
+springdoc:
+  swagger-ui:
+    tags-sorter: alpha

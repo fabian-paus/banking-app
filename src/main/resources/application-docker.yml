@@ -1,0 +1,6 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://database:5432/banking_db
+    username: postgres
+    password: admin
+    driver-class-name: org.postgresql.Driver
