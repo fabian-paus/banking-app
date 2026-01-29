@@ -61,7 +61,10 @@ public class ApiController {
         return Account.from(accountEntity);
     }
 
-    @Operation(summary = "Deposit money into an account")
+    @Operation(
+            summary = "Deposit money into an account",
+            description = "If the account does not exist, it will be created and the money deposited into it."
+    )
     @PostMapping("/accounts/{number}/deposit")
     public Account deposit(@PathVariable String number, @Valid @RequestBody DepositRequest body) {
 

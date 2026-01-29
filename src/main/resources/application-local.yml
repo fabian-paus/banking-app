@@ -1,4 +1,6 @@
 spring:
+  # Run against a local PostgreSQL database running at localhost:5432
+
   datasource:
     url: jdbc:postgresql://localhost:5432/banking_db
     username: postgres

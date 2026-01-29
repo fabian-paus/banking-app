@@ -1,3 +1,6 @@
+# Use a PostgreSQL database started in a Docker container with the instance name database
+# See /deployment/docker-compose.yml for how to use this profile in a deployment
+
 spring:
   datasource:
     url: jdbc:postgresql://database:5432/banking_db
