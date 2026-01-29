@@ -10,7 +10,8 @@ import java.util.List;
 
 @Schema(description = "History of balance changes for an account")
 public class AccountHistory {
-    public List<BalanceChange> changes = new ArrayList<>();
+    public final List<BalanceChange> changes = new ArrayList<>();
+    @Schema(description = "Pagination information")
     public PagedModel.PageMetadata page;
 
     public static AccountHistory from(Page<BalanceChangeEntity> entities) {

@@ -21,7 +21,7 @@ import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
 /**
- * Offers access to the account service via a HTTP API.
+ * Offers access to the account service via an HTTP API.
  * <p>
  * Features:
  *  - Deposit money into an account

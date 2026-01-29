@@ -1,4 +1,4 @@
-# During development and for testing, we us an in-memory H2 database.
+# During development and for testing, we use an in-memory H2 database.
 
 spring:
   datasource:
