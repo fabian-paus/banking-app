@@ -46,7 +46,7 @@ The app and a PostgresSQL database can be run in Docker.
 mvn package # Make sure to build the application before deploying 
 
 cd deployment
-docker compose up -d
+docker compose up
 ```
 
 You can check the status of the deployment via `docker compose ps`.
@@ -59,7 +59,7 @@ postgres_db            postgres:18          "docker-entrypoint.s…"   database 
 
 Again, you can check the OpenAPI/Swagger documentation at http://localhost:8080/swagger-ui/index.html.
 
-To stop the deployment, run:
+To stop the deployment, press Ctrl+C or run:
 ```
 docker compose down
 ```
